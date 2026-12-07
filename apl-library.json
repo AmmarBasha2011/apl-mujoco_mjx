@@ -1,0 +1,20 @@
+{
+  "name": "mujoco_mjx",
+  "package": "mujoco-mjx",
+  "version": "1.0.0",
+  "title": "مكتبة mujoco_mjx — مكتبة mujoco للغة APL للغة APL",
+  "description": "مكتبة mujoco للغة APL. كلمات عربية للغة APL تلف حزمة mujoco.",
+  "entry": "mujoco_mjx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mujoco-mjx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mujoco_mjx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mujoco_mjx"
+}
