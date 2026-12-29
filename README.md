@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة mujoco_mjx للغة APL
 
 مكتبة mujoco للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mujoco`.
